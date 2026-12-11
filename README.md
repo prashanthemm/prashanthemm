@@ -233,7 +233,7 @@
 </p>
 -->
 ---
-
+<!--
 ## 🌐 Find Me in the Digital Wilderness
 
 <p align="center">
@@ -272,11 +272,11 @@
   <a href="YOUR_HUGGINGFACE_URL">
     <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   </a>
--->  
+ 
 </p>
 
 ---
-
+-->
 ## 🎧 Currently Vibing To
 
 <p align="center">
